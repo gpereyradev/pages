@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Del cerco al estampado, como cambiar de plano.">
+  <meta name="theme-color" content="#1c1114">
+  <meta name="robots" content="noindex">
+  <title>Nostalgia · Nocturna</title>
+  <link rel="icon" href="assets/caballo.webp" type="image/webp">
+  <link rel="preload" href="assets/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fuentes.css">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="nocturna.css">
+</head>
+<body class="nocturna">
+<a class="skip" href="#contenido">Ir al contenido</a>
+
+
+    <header class="masthead" id="inicio">
+      <a class="brand" href="#inicio" aria-label="Inicio de Nostalgia"><img src="assets/logo.webp" alt="Nostalgia"></a>
+      <nav aria-label="Navegación principal">
+        <a href="#encuadre">La campaña</a>
+        <a href="https://www.instagram.com/nostalgiape23/" class="nav-instagram"  target="_blank" rel="noopener noreferrer">Instagram</a>
+      </nav>
+    </header>
+<main id="contenido">
+  <section class="film" id="encuadre" aria-labelledby="titulo">
+    <fieldset class="film-selector">
+      <legend class="sr">Elegir plano</legend>
+      <div class="film-frame">
+        <input class="sr" type="radio" name="plano" id="plano-calle" checked>
+        <input class="sr" type="radio" name="plano" id="plano-polo">
+        <div class="film-scenes">
+          <figure class="scene street-scene"><img src="assets/campana.webp" alt="Tres figuras junto a un cerco, en blanco y negro y con recuadros rojos"></figure>
+          <figure class="scene close-scene">
+            <img src="assets/negro-espalda.webp" alt="Detalle del estampado trasero del polo negro">
+          </figure>
+        </div>
+        <div class="film-copy">
+          <h1 id="titulo">La calle<br><em>de noche.</em></h1>
+          <p class="street-copy">La foto del cerco abre la campaña. Cambia de plano para ver el polo de cerca.</p>
+          <p class="close-copy">De cerca se ve el dibujo que lleva el polo negro en la espalda.</p>
+        </div>
+        <div class="film-controls">
+          <label for="plano-calle"><span class="mono">Plano 1</span>El cerco</label>
+          <label for="plano-polo"><span class="mono">Plano 2</span>El estampado</label>
+        </div>
+      </div>
+    </fieldset>
+  </section>
+  <section class="film-bottom" aria-labelledby="night-title">
+    <div><img src="assets/caballo.webp" alt="" class="night-horse"  loading="lazy" ><h2 id="night-title">Nos vemos<br><em>afuera.</em></h2></div>
+    <div><p>Dos polos oversize, en negro y en blanco. Si quieres verlos por los dos lados, acá los tienes.</p><a class="action" href="#polos">Ver los polos <span class="arrow down" aria-hidden="true"></span></a></div>
+  </section>
+  <section class="night-catalog" id="polos" aria-labelledby="night-catalog-title">
+    <div class="night-catalog-head"><h2 id="night-catalog-title">Los polos.</h2><a href="https://www.instagram.com/nostalgiape23/" class="action"  target="_blank" rel="noopener noreferrer">Preguntar por los polos</a></div>
+    <div class="night-garments">
+      <article><figure><img src="assets/negro-frente.webp" alt="Polo negro de frente" loading="lazy" ><figcaption>Polo oversize negro</figcaption></figure><details><summary>Ver espalda</summary><img src="assets/negro-espalda.webp" alt="Polo negro de espalda" loading="lazy" ></details></article>
+      <article><figure><img src="assets/blanco-frente.webp" alt="Polo blanco de frente" loading="lazy" ><figcaption>Polo oversize blanco</figcaption></figure><details><summary>Ver espalda</summary><img src="assets/blanco-espalda.webp" alt="Polo blanco de espalda" loading="lazy" ></details></article>
+    </div>
+  </section>
+  <aside class="up-next"><h2>En camino</h2><ul><li>Polera oversize</li><li>Hoodie</li><li>Joggers</li></ul></aside>
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-panel">
+        <div><img src="assets/caballo.webp" alt="" class="footer-horse"  loading="lazy" ></div>
+        <div><p>Nostalgia sale de Lima.</p><div class="footer-links"><a href="https://www.instagram.com/nostalgiape23/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@nostalgia23pe" target="_blank" rel="noopener noreferrer">TikTok</a></div></div>
+        <span class="mono">Nostalgia<br>Lima, Perú</span>
+      </div>
+      <nav class="proposal-nav" aria-label="Comparar propuestas">
+        <a href="index.html">Todas las propuestas</a>
+        <div><a href="editorial.html">Editorial</a><a href="fanzine.html">Fanzine</a><a href="uniforme.html">Uniforme</a><a href="nocturna.html" aria-current="page" >Nocturna</a></div>
+      </nav>
+    </footer>
+
+</body>
+</html>

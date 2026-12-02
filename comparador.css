@@ -1,0 +1,50 @@
+.comparador { background: #1a1715; }
+.compare { max-width: 112rem; margin: 0 auto; padding: 0 var(--edge) 4rem; }
+.compare-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 5.35rem; border-bottom: 1px solid #634b40; }
+.compare-top > a:last-child { padding: .65rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .3em; }
+.compare-heading { display: grid; grid-template-columns: 1.45fr .55fr; align-items: end; gap: 1.2rem 2rem; padding-block: clamp(2rem, 4.8vw, 5rem) clamp(1.45rem, 3.15vw, 3rem); }
+.compare-heading h1 { font: 800 clamp(4rem, 9.2vw, 10rem)/.79 var(--display); text-transform: uppercase; letter-spacing: -.026em; }
+.compare-heading em { display: inline-block; color: #de946c; font: italic 600 .69em/1 var(--serif); text-transform: none; letter-spacing: -.065em; }
+.compare-heading > p { max-width: 24ch; justify-self: end; color: #e1c8b7; font-size: clamp(1rem, 1.5vw, 1.28rem); padding-bottom: .3rem; }
+.proposals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.85rem, 1.65vw, 1.65rem); }
+.proposal { min-width: 0; border-bottom: 1px solid #634b40; padding-bottom: 1.1rem; }
+.preview-art { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: .89; }
+.preview-art img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+.mini-text { position: absolute; z-index: 2; font: 800 clamp(1.7rem, 3.05vw, 3.9rem)/.81 var(--display); text-transform: uppercase; letter-spacing: -.02em; }
+.mini-text i { font: italic 600 .72em/.95 var(--serif); text-transform: none; }
+.preview-editorial .preview-art { background: #33221a; }
+.preview-editorial .mini-text { top: 9%; left: 7%; color: #f2e3cb; }
+.preview-editorial i { color: #e49972; }
+.preview-editorial img { left: 28%; top: 30%; width: 72%; height: 70%; object-position: 54% 67%; filter: sepia(.23); }
+.preview-editorial img.mini-insert { left: 8%; top: auto; bottom: 7%; width: 35%; height: 39%; border: 4px solid #e9d8bd; transform: rotate(-7deg); }
+.preview-fanzine .preview-art { background: #ab442f; color: #fae9ce; }
+.preview-fanzine img { width: 60%; height: 58%; top: 7%; left: 30%; border: 4px solid #e8cfaa; transform: rotate(8deg); }
+.preview-fanzine .mini-text { top: 60%; left: 6%; text-shadow: .06em .06em #623022; }
+.preview-fanzine img.mini-horse { width: 27%; height: 22%; top: 16%; left: 5%; border: 0; object-fit: contain; transform: rotate(-10deg); }
+.preview-uniforme .preview-art { background: #e5dac7; color: #251c18; }
+.preview-uniforme .mini-text { top: 7%; left: 7%; }
+.preview-uniforme img { width: 63%; height: 66%; right: 8%; bottom: 8%; object-fit: contain; mix-blend-mode: multiply; }
+.mini-swatches { position: absolute; bottom: 10%; left: 9%; width: 9%; aspect-ratio: 1; background: #261d18; box-shadow: 0 -1.4rem 0 #fff6e6; }
+.preview-nocturna .preview-art { background: #2b1119; }
+.preview-nocturna .preview-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, #30131c 4%, transparent 65%); }
+.preview-nocturna img { width: 100%; height: 92%; object-position: 58% 48%; filter: sepia(.36) brightness(.72); }
+.preview-nocturna .mini-text { bottom: 10%; left: 8%; color: #f6e3ce; }
+.preview-nocturna i { color: #eea18f; }
+.preview-title { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding-block: .7rem .25rem; }
+.preview-title h2 { font: 700 clamp(1.8rem, 3vw, 3rem)/1 var(--display); }
+.preview-title .arrow { color: #dc946e; transition: transform .2s; }
+.proposal:hover .preview-title .arrow { transform: translateX(.2rem); }
+.proposal:hover h2 { color: #f2b091; }
+.proposal p { color: #dfc9b8; font-size: .95rem; }
+@media (max-width: 890px) {
+  .proposals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mini-text { font-size: clamp(2rem, 5.5vw, 4.3rem); }
+}
+@media (max-width: 640px) {
+  .compare-top { min-height: 4.2rem; font-size: .86rem; }
+  .compare-heading { grid-template-columns: 1fr; }
+  .compare-heading h1 { font-size: clamp(3.55rem, 11.8vw, 5.4rem); }
+  .compare-heading > p { justify-self: start; }
+  .mini-text { font-size: clamp(1.52rem, 6.4vw, 2.75rem); }
+  .proposal p { font-size: .84rem; }
+}
